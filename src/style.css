@@ -1,0 +1,88 @@
+:root {
+  --paper: #171614;
+  color-scheme: dark;
+}
+html,
+body {
+  margin: 0;
+  background: var(--paper);
+  overscroll-behavior: none;
+}
+#press {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100lvh;
+  display: block;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+#run {
+  width: 1px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Static fallback (no WebGL2) */
+.fallback {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: 8vh 16px 10vh;
+  background: #171614;
+  color: #d8d2c4;
+  font-family: "Instrument Sans Variable", "Instrument Sans", system-ui, sans-serif;
+}
+.fallback header {
+  max-width: 1100px;
+  margin: 0 auto 6vh;
+}
+.fallback .fallback-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.fallback .fallback-sub {
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 450;
+  opacity: 0.6;
+}
+.fallback figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 6vh;
+  max-width: 100%;
+}
+.fallback figure:last-child {
+  margin-bottom: 0;
+}
+.fallback canvas {
+  display: block;
+  max-width: 100%;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+.fallback figcaption {
+  margin-top: 14px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.55;
+}
+.noscript {
+  color: #d8d2c4;
+  font: 16px/1.5 system-ui, sans-serif;
+  max-width: 34rem;
+  margin: 30vh auto;
+  padding: 0 16px;
+}
