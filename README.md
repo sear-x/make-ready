@@ -6,7 +6,7 @@
 
 Scroll and the press runs. A blank sheet is fed onto the pile, then each ink is laid down by its own roller. Where a print has no ink at all, the paper is pressed and keeps only a dent. Your pointer is the lamp. The top print is yours to pick up, or to throw away.
 
-**[Open the edition →](https://ashmit0014.github.io/make-ready/)**
+**[Open the edition →](https://sear-x.github.io/make-ready/)**
 
 ## The edition
 
